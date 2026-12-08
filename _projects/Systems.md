@@ -5,9 +5,9 @@ description: MAE 3260
 technologies: []
 image: 
 ---
-<iframe 
-    src="assets/images/systemsFinal.pdf"
+<iframe
+    src="{{ '/assets/images/systemsFinal.pdf' | relative_url }}"
     width="100%"
-    height="800px"
+    height="800"
     style="border: none;">
 </iframe>
