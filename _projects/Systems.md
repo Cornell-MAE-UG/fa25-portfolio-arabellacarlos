@@ -5,4 +5,4 @@ description: MAE 3260
 technologies: []
 image: 
 ---
-systems
+<a href="images/systemsFinal.pdf" class="image fit"><img src="images/systemsFinal" alt=""></a>
