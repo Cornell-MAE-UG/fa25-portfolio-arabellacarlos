@@ -6,8 +6,8 @@ technologies: []
 image: 
 ---
 <iframe
-    src="{{ '/assets/images/systemsFinal.pdf' | relative_url }}"
+    src="{{ site.baseurl }}/assets/images/systemsFinal.pdf"
     width="100%"
-    height="800"
+    height="800px"
     style="border: none;">
 </iframe>
