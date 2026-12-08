@@ -6,7 +6,7 @@ technologies: []
 image: 
 ---
 <iframe 
-    src="images/systemsFinal.pdf"
+    src="assets/images/systemsFinal.pdf"
     width="100%"
     height="800px"
     style="border: none;">
