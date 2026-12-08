@@ -7,9 +7,15 @@ image:
 ---
 
 
-<iframe
-    src="https://cornell-mae-ug.github.io/fa25-portfolio-arabellacarlos/assets/images/systemsFinal.pdf"
+<object
+    data="https://cornell-mae-ug.github.io/fa25-portfolio-arabellacarlos/assets/images/systemsFinal.pdf"
+    type="application/pdf"
     width="100%"
-    height="800px"
-    style="border: none;">
-</iframe>
+    height="900px">
+    <p>
+        Your browser cannot display the PDF.
+        <a href="https://cornell-mae-ug.github.io/fa25-portfolio-arabellacarlos/assets/images/systemsFinal.pdf">
+            Click here to view the PDF.
+        </a>
+    </p>
+</object>
